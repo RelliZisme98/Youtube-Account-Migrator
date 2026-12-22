@@ -1,0 +1,18 @@
+# Virtual environment & cache
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+
+# Sensitive credentials & session data (NEVER commit these)
+client_secret*.json
+token*.json
+cookies.txt
+
+# Migration state, backups & logs
+*_state.json
+*_state.json.*
+*.bak*
+*.log
+*.tmp
+yt_history_snapshot.json
