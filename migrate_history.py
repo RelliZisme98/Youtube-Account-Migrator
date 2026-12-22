@@ -296,7 +296,7 @@ def main() -> int:
         return 3
 
     print(f"\nBắt đầu đánh dấu đã xem từ '{args.browser}' ({workers} luồng)...")
-    print("(Lưu ý: Hãy đảm bảo trình duyệt/cookie đang đăng nhập đúng mail mới rellizisme98@gmail.com)\n")
+    print("(Lưu ý: Hãy đảm bảo trình duyệt/cookie đang đăng nhập đúng tài khoản YouTube đích)\n")
 
     state_lock = threading.Lock()
     stop_event = threading.Event()
