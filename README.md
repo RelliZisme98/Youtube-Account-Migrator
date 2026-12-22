@@ -127,6 +127,6 @@ python3 migrate_history.py \
 
 ## Xử lý sự cố thường gặp
 
-- **`[TẠM DỪNG] YouTube đang âm thầm bỏ qua không ghi nhận lịch sử`:** Tài khoản vừa gửi quá nhiều lượt xem liên tục nên YouTube tạm ngưng ghi nhận. Đợi 30–60 phút (hoặc vài tiếng) rồi chạy lại với `--workers 1 --delay 3.0`; các video chưa được ghi đã tự động được giữ lại để chạy bù.
+- **`[TẠM DỪNG] YouTube đang âm thầm bỏ qua không ghi nhận lịch sử`:** Thường có thể chạy lại ngay (hoặc đợi vài phút nếu vẫn bị dừng tiếp); các video chưa được ghi đã tự động được giữ lại để chạy bù. Nếu lặp lại nhiều lần, hãy giảm xuống `--workers 1 --delay 3.0`.
 - **`[DỪNG] Cookie hết hạn`:** Mở lại trình duyệt kiểm tra đã đăng nhập đúng `<EMAIL_MOI>` trên YouTube chưa (hoặc xuất lại `cookies.txt` mới).
 - **`[TẠM DỪNG] Đã hết quota YouTube API trong ngày` (ở `migrate_youtube.py`):** Đợi sau 15:00 giờ Việt Nam (00:00 giờ Pacific) để Google reset quota, hoặc dùng thêm file `client_secret` từ project khác.
